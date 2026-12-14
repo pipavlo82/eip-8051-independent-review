@@ -1,0 +1,46 @@
+{
+ "architecture": "AMD64",
+ "binaries": {
+  "msys-crypto-3.dll": "1386eb252a9b79ebd3e5287a0be2f18aca671b0510795115d5c9f11b34fea43c",
+  "openssl.exe": "063e62dcc027fc5dbb1343de631f02a9291f8b1df0b4e37012e49a03d525aad4",
+  "python.exe": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14"
+ },
+ "openssl": "OpenSSL 3.5.6 7 Apr 2026 (Library: OpenSSL 3.5.6 7 Apr 2026)",
+ "packages": {
+  "dilithium-py": {
+   "files": {
+    "dilithium_py/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dilithium_py/dilithium/__init__.py": "41609f3643022d5491999af88e765f41c204d062362eeae5a113347b3683f8f3",
+    "dilithium_py/dilithium/default_parameters.py": "67aa0e048b589af1990177a24970b9a952bcc883e3c522e1b542ec21bba10964",
+    "dilithium_py/dilithium/dilithium.py": "99b3313cfa951c10b9e45534b958e749e7ddd3d055097f50684a193c739c6cfe",
+    "dilithium_py/drbg/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dilithium_py/drbg/aes256_ctr_drbg.py": "42a77e577b9c370e4dd088ff53ae1cc8e24bcdfc9facf8e079345d697dbb90c0",
+    "dilithium_py/ml_dsa/__init__.py": "5020f6541f94b0f9319cb5cdf49c1b3b3df9490bddc7c048a127fa5503bd0838",
+    "dilithium_py/ml_dsa/default_parameters.py": "fb56d4e56a39bf35785ef63698666f22d1a4bd4ebd407b2773a914ad4ae41eba",
+    "dilithium_py/ml_dsa/hash_ml_dsa.py": "f9eb96779f1978218c211616ebec09d5e01150f190016f14a011e597f78ee829",
+    "dilithium_py/ml_dsa/ml_dsa.py": "fc4ab124f10bece25c5a3edd5e6b7200d44913c5b44f7711350e6095cee078d8",
+    "dilithium_py/ml_dsa/pkcs.py": "844baa09c81dc44e1bf3f6023766df74edc2b18390dd67abbc442406c6015ca9",
+    "dilithium_py/modules/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dilithium_py/modules/modules.py": "57a33b9bb7cf7cb80a6f758b3700213341b2a8ae4ef341064585e78a01a74649",
+    "dilithium_py/modules/modules_generic.py": "670300a527f04790c447a13f41102d7b357b8c9e801cbffd13cdae06014d7b2d",
+    "dilithium_py/polynomials/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dilithium_py/polynomials/polynomials.py": "0a65c04a9f40a5a7a4ccea3109221c0ce410cce5101151215f02b3efe26cd3d9",
+    "dilithium_py/polynomials/polynomials_generic.py": "ddcb34cee8bc553d977e0ba04ea6aa12c51466c520c90103ca9c99dd0291ae3e",
+    "dilithium_py/shake/shake_wrapper.py": "5a64cbcac64cb741a8ae92a5628ba10405a810048a337b2419f52911994d5ff5",
+    "dilithium_py/utilities/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dilithium_py/utilities/utils.py": "028f9516b58f3bbfd57746ab58b747e6b6861637ca6140729255a9ddabc54cef"
+   },
+   "version": "1.5.1"
+  },
+  "pycryptodome": {
+   "files": {
+    "Crypto/Hash/_keccak.pyd": "6a07d23403feaf3486c3dfd243718069d2f5da52930ddc8f48081074d8913789",
+    "Crypto/Hash/_keccak_avx2_bmi2.pyd": "8646ff85f9ed474e16dad5c90b0bcca5caf5c3fff9bee8b32189686509e60796",
+    "Crypto/Hash/keccak.py": "779e59431062cf70995f04667259725d3f7e29ed1477cbab310cea50a67cc303",
+    "Crypto/SelfTest/Hash/test_keccak.py": "94f4ee96222621fc5b73f1f30ac96999d5f87f6bd8bb0bd4e8b3715d72fd8855"
+   },
+   "version": "4.7.0"
+  }
+ },
+ "python": "3.12.10"
+}

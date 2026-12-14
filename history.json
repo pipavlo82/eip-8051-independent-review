@@ -1,0 +1,123 @@
+[
+ {
+  "blob": "422d7ed2547eb71055f92b6543d2a12fc78022b9",
+  "bytes": 15943,
+  "commit": "108c8f7fb89a448afd63b45a862dbe7b6a6fe24a",
+  "date": "2025-12-17T10:29:24Z",
+  "parents": [
+   "530aafbf70773d1ca4d04c9aa133580dc63b2973"
+  ],
+  "sha256": "ef1c47de4a0f0eb76a360ff8bb3b4ed4191f1fbaddb5ae411ed7fa86d4b7c79e",
+  "subject": "Add EIP: Precompile for ML-DSA signature verification"
+ },
+ {
+  "blob": "278a688324bae0dcd3e67caf13b2d03e42335bb9",
+  "bytes": 15945,
+  "commit": "45e0aedd04cecf20415504a796f74299fe52d70d",
+  "date": "2025-12-18T16:31:15Z",
+  "parents": [
+   "febe0e850bcc7b3b69516d3fa2e869eb89e5371e"
+  ],
+  "sha256": "4f4c5d235508d5ab6d95968e816e9b2b729e9cdc702d21eeeb617a00c9808254",
+  "subject": "Update EIP-8051: align EIP-8051 signature_info length with ML-DSA container"
+ },
+ {
+  "blob": "0c2370b830ad3448e0bafdb1eec415e7fcf86a46",
+  "bytes": 15956,
+  "commit": "240f7f52e92b8bd6525be33d6ab24938b04cb7cd",
+  "date": "2026-01-07T09:09:26Z",
+  "parents": [
+   "f074d6e2476830c55163df6d75c03be61f7a62b4"
+  ],
+  "sha256": "a3c4e6960d80c2ea60bc47aca0b6efe259be362e5ed6b1935ca58d07307f166a",
+  "subject": "Update EIP-8051: fix grammar and spelling errors"
+ },
+ {
+  "blob": "65b8342b3184c06a4a7d994b8f8ce3df4a9d394f",
+  "bytes": 15968,
+  "commit": "9221fa159f262f59d99d69f0902891502551db8c",
+  "date": "2026-01-07T11:47:50Z",
+  "parents": [
+   "1da39b1f388d8edf4083a19e5ff3a165ba0b5228"
+  ],
+  "sha256": "d5dff515555d367091ea288234f3191010d04278db2370052849b285c9618dc5",
+  "subject": "Update EIP-8051: Fix undefined variable reference"
+ },
+ {
+  "blob": "3d1b31eda78ffe956029f0983890ddd854004420",
+  "bytes": 15968,
+  "commit": "27647e64f40ceadddcffe105dfc043dc278b27cb",
+  "date": "2026-02-06T14:19:02Z",
+  "parents": [
+   "c1bb8ca997b2ce7419690da8c8ddfe55acb0a3b4"
+  ],
+  "sha256": "9a2cc02e7c4ccfb1a1a642f99a1c69950393c2b099d840e99701e8e0112b3c46",
+  "subject": "Update EIP-8051: Fix precompile naming in specification table"
+ },
+ {
+  "blob": "c11cf2d96f33d6fc0e881bd7ef8142ecc2f52367",
+  "bytes": 16002,
+  "commit": "c88d38faaeb1605ce78fd3cd0b2bf0d79a7870aa",
+  "date": "2026-02-06T14:19:52Z",
+  "parents": [
+   "27647e64f40ceadddcffe105dfc043dc278b27cb"
+  ],
+  "sha256": "b06c56b1864c1819a057eb274283d5fffc5f7b22d490ad7c5975f7db92abb2b6",
+  "subject": "Update EIP-8051: link EIP-7932 references"
+ },
+ {
+  "blob": "45eca53f115a0bfbc19120c6673033f4e5310c81",
+  "bytes": 16166,
+  "commit": "1ccf659daf5f874b7b56b49c3f2cfafcd2e47605",
+  "date": "2026-02-06T14:21:12Z",
+  "parents": [
+   "c88d38faaeb1605ce78fd3cd0b2bf0d79a7870aa"
+  ],
+  "sha256": "9a1c174da062c94a56579eb9a90ce392f2b508cb73b1c77efd04013ad48f87d6",
+  "subject": "Update EIP-8051: define ML-DSA beta norm bound"
+ },
+ {
+  "blob": "356efb5aa47a153440e4c3044ee3f0c4e53740ba",
+  "bytes": 21787,
+  "commit": "bdec619add117cc7d79d21a0d6551216016b4104",
+  "date": "2026-12-10T21:16:50Z",
+  "parents": [
+   "a9f67d651093b732342962a8a27af0a23c82db25"
+  ],
+  "sha256": "bdbcc650fdab04345e42602c8199040d22cb5652559e9df74f8cc8e39fe444b2",
+  "subject": "Update EIP-8051: Eip 8051 mldsa65 87"
+ },
+ {
+  "blob": "45eca53f115a0bfbc19120c6673033f4e5310c81",
+  "bytes": 16166,
+  "commit": "765ebd4ed50103e02f0484de6f6b18ae525a4a05",
+  "date": "2026-12-09T10:01:49Z",
+  "parents": [
+   "78597b809ff30dec636687e60885710b3d227972"
+  ],
+  "sha256": "9a1c174da062c94a56579eb9a90ce392f2b508cb73b1c77efd04013ad48f87d6",
+  "subject": "Update EIP-8051: restrict to ML-DSA-65 and ML-DSA-87 with FIPS 204 encodings"
+ },
+ {
+  "blob": "526ce76386e78b080a466b1e210b519ed07158d5",
+  "bytes": 21028,
+  "commit": "3eee3cca8acc73c1a11b1b366f7cace23ba81c94",
+  "date": "2026-12-09T10:11:43Z",
+  "parents": [
+   "765ebd4ed50103e02f0484de6f6b18ae525a4a05"
+  ],
+  "sha256": "90074fb73f95c18154c1c526e89f403de7b04a741bd5abd12e214f9a2328e9ba",
+  "subject": "Update EIP-8051: restrict to ML-DSA-65 and ML-DSA-87 with FIPS 204 encodings"
+ },
+ {
+  "blob": "356efb5aa47a153440e4c3044ee3f0c4e53740ba",
+  "bytes": 21787,
+  "commit": "a14856ad5022f7845f103e413bf4f2681bbcfa54",
+  "date": "2026-12-09T14:04:50Z",
+  "parents": [
+   "3eee3cca8acc73c1a11b1b366f7cace23ba81c94"
+  ],
+  "sha256": "bdbcc650fdab04345e42602c8199040d22cb5652559e9df74f8cc8e39fe444b2",
+  "subject": "Update EIP-8051: restrict to ML-DSA-65 and ML-DSA-87 with FIPS 204 encodings"
+ }
+]

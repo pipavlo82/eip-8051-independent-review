@@ -1,0 +1,1055 @@
+{
+ "10557": {
+  "author": "simonmasson",
+  "base": "4f54e1b158ebd3df3acbe5da57899950de56443c",
+  "commits": [
+   {
+    "date": "2025-02-18T07:20:44Z",
+    "sha": "fa3551264a9081797c696acf359fbff719512e51",
+    "subject": "Push EIP NTT proposal with assets"
+   },
+   {
+    "date": "2025-02-18T08:02:46Z",
+    "sha": "3dfc3bef23991d64cb7d42b4524ae166cb720bff",
+    "subject": "update mail, link and PR number"
+   },
+   {
+    "date": "2025-02-18T08:08:12Z",
+    "sha": "7690f7b9c69f05a0aa1bf8f33cf86102d30ae34c",
+    "subject": "Merge branch 'eip/NTT-proposal'"
+   },
+   {
+    "date": "2025-02-18T08:19:17Z",
+    "sha": "bc44051cc7736d247d6157b5653e59914383adad",
+    "subject": "update mail"
+   },
+   {
+    "date": "2025-10-15T10:57:55Z",
+    "sha": "34bdf2c4374de01d9b840e23bb66e8c09fa0f37f",
+    "subject": "README for assets"
+   },
+   {
+    "date": "2025-10-15T11:03:28Z",
+    "sha": "65f68521d01886da52bc06571e7b9b6a9cbf4d79",
+    "subject": "add the Python code"
+   },
+   {
+    "date": "2025-10-15T11:08:09Z",
+    "sha": "187961abb98470625d5f78406e309e246326f677",
+    "subject": "Added Solidity src/ and test/"
+   },
+   {
+    "date": "2025-10-15T13:13:55Z",
+    "sha": "97266479ea5a59e839e570bacba60da37f8ae071",
+    "subject": "clean python, update solidity tests"
+   },
+   {
+    "date": "2025-10-15T13:16:30Z",
+    "sha": "88073e38bd84b62ecfdaa58e375610534c666b99",
+    "subject": "EIP Dilithium Markdown file"
+   },
+   {
+    "date": "2025-10-15T13:44:10Z",
+    "sha": "d9bae97438b4452667243246916f5b22b2bcab2a",
+    "subject": "include files for running solidity code"
+   },
+   {
+    "date": "2025-10-15T13:46:17Z",
+    "sha": "f596a84cf342f100aa3b9147bf0052df695756a7",
+    "subject": "makefile"
+   },
+   {
+    "date": "2025-10-15T13:56:09Z",
+    "sha": "43bacfed4d8a0198d342a3e7f701cff25224103a",
+    "subject": "point to assets/"
+   },
+   {
+    "date": "2025-10-15T15:23:28Z",
+    "sha": "a4a95e523bf953f250a6b95cc5fe590eb3e2bb8f",
+    "subject": "remove useless readme"
+   },
+   {
+    "date": "2025-10-15T15:31:01Z",
+    "sha": "13967bcfc5fddd463576a4f8c348ca97b553ab7e",
+    "subject": "README"
+   },
+   {
+    "date": "2025-10-15T15:32:14Z",
+    "sha": "18750a600338751e3f6a56fbcb3c35974242f3ee",
+    "subject": "clean python code"
+   },
+   {
+    "date": "2025-10-15T16:12:18Z",
+    "sha": "0e152f62b41f2a2b1ba968ade0e330f9fbb5d915",
+    "subject": "Merge pull request #3 from ethereum/master"
+   },
+   {
+    "date": "2025-10-17T08:25:00Z",
+    "sha": "01e3db23733db4a7b0ce988cf75a68fa0e6ab546",
+    "subject": "Merge branch 'ethereum:master' into eip/dilithium"
+   },
+   {
+    "date": "2025-10-17T08:29:43Z",
+    "sha": "d142c1feb7c84beda24ead7552783ddfb2787b28",
+    "subject": "remove asset ntt"
+   },
+   {
+    "date": "2025-10-17T08:30:20Z",
+    "sha": "bd15c7fefc96c4485646d9d79f1a66ff400ea254",
+    "subject": "remove EIP NTT"
+   },
+   {
+    "date": "2025-10-17T08:38:59Z",
+    "sha": "480dd07fb8343d2cc83a27d8cdcc34409c9e9d8a",
+    "subject": "Temporary name for the EIP with .."
+   },
+   {
+    "date": "2025-10-17T08:42:18Z",
+    "sha": "25107b0c6ee925afd6e635f1af173fe9afea2cd3",
+    "subject": "escape semicolumn title"
+   },
+   {
+    "date": "2025-10-17T08:43:19Z",
+    "sha": "c30d95898d220b30d514fbca6751f87be426d954",
+    "subject": "parenthesis;"
+   },
+   {
+    "date": "2025-10-17T08:47:45Z",
+    "sha": "d0908d4197b4a28a5d1f1ed6813deddc93255bf0",
+    "subject": "name fixed"
+   },
+   {
+    "date": "2025-10-17T08:54:12Z",
+    "sha": "a85a7df3dadfec37740329fe65ed32786c7b11d8",
+    "subject": "fix header"
+   },
+   {
+    "date": "2025-10-17T08:57:05Z",
+    "sha": "3f132d2a2b0497a3c42ae5956bb2284f8291731f",
+    "subject": "author"
+   },
+   {
+    "date": "2025-10-17T08:59:14Z",
+    "sha": "7efb2b22cda580920071dd611a82221741b3fe08",
+    "subject": "author as a string"
+   },
+   {
+    "date": "2025-10-17T09:01:33Z",
+    "sha": "30956a6a5c4ed90db494e52ae6759922780a6fcf",
+    "subject": "formatting header"
+   },
+   {
+    "date": "2025-10-17T09:05:46Z",
+    "sha": "fafdaa3e614254a8a64e42739e913dcac7f29e24",
+    "subject": "fake magician link for now"
+   },
+   {
+    "date": "2025-10-17T09:10:48Z",
+    "sha": "9f38f785dd744ea13209841c0bb7f7f4b944c277",
+    "subject": "minor"
+   },
+   {
+    "date": "2025-10-17T09:13:54Z",
+    "sha": "1b05a688caeb9bda33cce538a604d434e0919d26",
+    "subject": "eip test numbe"
+   },
+   {
+    "date": "2025-10-17T09:35:22Z",
+    "sha": "604a0e6099f3e370e13de15ebff4055e6b0053f7",
+    "subject": "readme removed"
+   },
+   {
+    "date": "2025-10-17T11:46:09Z",
+    "sha": "b34675e60875c3011f6aa61c9c15adbb689e4bda",
+    "subject": "remove readme"
+   },
+   {
+    "date": "2025-10-17T13:28:04Z",
+    "sha": "31213a679ff1a84d967940a613db847e57608caa",
+    "subject": "update lien magicians"
+   },
+   {
+    "date": "2025-10-20T09:55:26Z",
+    "sha": "84461839bb26b8d26068f871f563b1e8ddb53143",
+    "subject": "EIP8051: Add assigned number"
+   },
+   {
+    "date": "2025-10-20T10:06:17Z",
+    "sha": "fece2aa157926e653e30a431fd733d6db17c8031",
+    "subject": "update to correct magician link"
+   },
+   {
+    "date": "2025-10-20T10:33:57Z",
+    "sha": "4483e99d56dea539f2b0e18f38a912af1c254473",
+    "subject": "rename asset directory according to EIP number"
+   },
+   {
+    "date": "2025-10-20T10:40:55Z",
+    "sha": "78315b7d3daa38a056df187caa19d64c97883079",
+    "subject": "linting"
+   },
+   {
+    "date": "2025-10-20T10:46:27Z",
+    "sha": "598473764b9b66480c34cad438974676a22d098e",
+    "subject": "linting"
+   },
+   {
+    "date": "2025-10-20T10:56:07Z",
+    "sha": "0356bed61a48cd463bf5a5a1f4a543abbaea615f",
+    "subject": "linter: remove numbers in section"
+   },
+   {
+    "date": "2025-10-20T11:01:02Z",
+    "sha": "1e724f2e556518a6d0a84aeccd3fb7f72fbf5771",
+    "subject": "linter: spaces"
+   },
+   {
+    "date": "2025-10-20T11:06:02Z",
+    "sha": "6169c95b2ddd7f382236d235852114782db2ad74",
+    "subject": "linter: subsection to subsubsection to respect template"
+   },
+   {
+    "date": "2025-10-20T12:10:08Z",
+    "sha": "ad2f185f5f07ec1fbf9ae59e51338782337f3119",
+    "subject": "linter: bullet errors correction"
+   },
+   {
+    "date": "2025-10-20T12:22:38Z",
+    "sha": "1de80f2eecee8a6c2e83c8693ce481ff9ef436f7",
+    "subject": "provide precompile addresses + final linting"
+   },
+   {
+    "date": "2025-10-20T14:04:17Z",
+    "sha": "174919885fca6167a778970e2509407998a4376f",
+    "subject": "linter: blank lines"
+   },
+   {
+    "date": "2025-10-20T14:15:25Z",
+    "sha": "4df4e4365e5fd01c13cc7a578147879c4158880e",
+    "subject": "linter: newline at end of file"
+   },
+   {
+    "date": "2025-11-01T14:20:29Z",
+    "sha": "017fbe76b8be9a86bb5ba8678e397775862950ea",
+    "subject": "Move and update info related to EIP-7932"
+   },
+   {
+    "date": "2025-11-14T19:49:45Z",
+    "sha": "25e105a0e9500fd3a818231cc7c5afef59220802",
+    "subject": "Remove python implementation and provide KAT vectors"
+   },
+   {
+    "date": "2025-11-14T19:52:34Z",
+    "sha": "afb839156afcc1ef8711f906d6f107c666827c2c",
+    "subject": "Remove python code, provide KAT vectors"
+   },
+   {
+    "date": "2025-11-14T20:24:20Z",
+    "sha": "da2f9dd71c165ef36eb2e64d989e82f412ac191e",
+    "subject": "clean code"
+   },
+   {
+    "date": "2025-11-14T20:36:34Z",
+    "sha": "b357718831e8f089060f60929b4f68f276dba804",
+    "subject": "Updated version of the KAT match NIST"
+   },
+   {
+    "date": "2025-11-14T20:41:55Z",
+    "sha": "dadef5fe6ec049460d13f95c6401a2dcffd08c3f",
+    "subject": "add a KAT test function for EVM version"
+   },
+   {
+    "date": "2025-11-14T20:46:37Z",
+    "sha": "f178a09b18f6f2933f02d43c841950257d0fe662",
+    "subject": "Add comments"
+   },
+   {
+    "date": "2025-11-14T20:52:44Z",
+    "sha": "3f99af72438c9ebb2cd02ebfd754c04491de224f",
+    "subject": "comments about the assets"
+   },
+   {
+    "date": "2025-11-15T23:04:01Z",
+    "sha": "0be57375d3b3e9dbe3633249e01db9d831e1b745",
+    "subject": "remove solidity code"
+   },
+   {
+    "date": "2025-11-15T23:09:14Z",
+    "sha": "7747dfe969deb447926bc886a06b8cd62923f1b1",
+    "subject": "ref implem"
+   },
+   {
+    "date": "2025-11-20T19:09:46Z",
+    "sha": "69aea8bdb1f66aadce5a6002be2d59ae12e8bf48",
+    "subject": "fix lint"
+   },
+   {
+    "date": "2025-12-15T08:37:02Z",
+    "sha": "cb89aa66c59b47091306d622952e25d9fa2895d9",
+    "subject": "complete readme assets"
+   },
+   {
+    "date": "2025-12-15T08:39:18Z",
+    "sha": "882aadd4f54c34ad8cf34e0a6409f716d5472f0b",
+    "subject": "link to kat test files"
+   },
+   {
+    "date": "2025-12-15T08:49:31Z",
+    "sha": "52030833065678b889812add9811125febece7a8",
+    "subject": "lint"
+   },
+   {
+    "date": "2025-12-15T16:26:04Z",
+    "sha": "10f0ae3b16553f17d124d28d11801310d6078bae",
+    "subject": "lint++"
+   },
+   {
+    "date": "2025-12-15T16:28:02Z",
+    "sha": "b8d443b3319e567c0f13c69a80a27028c5ab9b57",
+    "subject": "lint"
+   },
+   {
+    "date": "2025-12-15T17:42:16Z",
+    "sha": "42b7dfd6fa6964914f60c474fb90d84aa55bd951",
+    "subject": "lint"
+   },
+   {
+    "date": "2025-12-15T17:43:21Z",
+    "sha": "e0955a3c6629dfe2c34d4f87e65cc6f4e04cd54f",
+    "subject": "lint"
+   },
+   {
+    "date": "2025-12-15T17:46:26Z",
+    "sha": "108bea0e417c2f4e064d4f470c2493f31dc3b352",
+    "subject": "change name file"
+   },
+   {
+    "date": "2025-12-17T09:05:10Z",
+    "sha": "bbcc80dba13e65c5d750f844a8cfa6abda9cabd0",
+    "subject": "references to eip and readme file"
+   },
+   {
+    "date": "2025-12-17T09:35:05Z",
+    "sha": "31e6ab011ccbdb30c327cc14638556dfcd8cd19e",
+    "subject": "fix broken link"
+   }
+  ],
+  "created": "2025-10-17T08:35:01Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2025-10-17T08:35:41Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#issuecomment-3414441617"
+   },
+   {
+    "author": "github-actions[bot]",
+    "body_sha256": "0614f53d5944298a83493f4204f99ab43bbeaa750ff33ef3f49dd67b4fa21de7",
+    "date": "2025-12-17T09:18:58Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#issuecomment-3664410070"
+   }
+  ],
+  "head": "31e6ab011ccbdb30c327cc14638556dfcd8cd19e",
+  "inline": [
+   {
+    "author": "abcoathup",
+    "body_sha256": "4cb4e7fd51053f26cf57779e5bd0c1f68ab691ed8d8e463bce53d31450c6daca",
+    "date": "2025-10-20T03:01:26Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2443718512"
+   },
+   {
+    "author": "abcoathup",
+    "body_sha256": "53039e2bc69ea6a7149228031baedb21705bf1bd11ec1f819486c83f475cd1ff",
+    "date": "2025-10-20T03:02:44Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2443719545"
+   },
+   {
+    "author": "abcoathup",
+    "body_sha256": "4272aa35c7957cf89f57e918a2a3af1c62a5b39d9b55331058fac31ec73ba8d8",
+    "date": "2025-10-20T03:03:32Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2443720198"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "c81cd6ae47a737b95492b51231e12fede9a3e2a75ddf660bcbfbe818b9e2aa8d",
+    "date": "2025-10-21T15:36:49Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2448801303"
+   },
+   {
+    "author": "rdubois-crypto",
+    "body_sha256": "24822b13c81290a30afb9a5ae52e009494bdaf8d3f74a23dd96a8aa6b55c5cb5",
+    "date": "2025-10-23T21:17:44Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2457403628"
+   },
+   {
+    "author": "SamWilsn",
+    "body_sha256": "f7572fbc385310cf5e5650152c621b4dc78270deceaa5106db7d8b10c8f3f51b",
+    "date": "2025-10-25T14:56:43Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2462887421"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "07bfa5710e5f056311f9c31b8d9a15ce587a7a2e8d6352d1714f80004a31cd36",
+    "date": "2025-11-10T15:07:31Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2510930930"
+   },
+   {
+    "author": "simonmasson",
+    "body_sha256": "24c03956583802cfea66ea8314768147cdce43fa30ad8c0321303478dc7eda52",
+    "date": "2025-11-14T20:49:08Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2528898718"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "0a433e32f2faf0d96d471c666cb0362992ca8ebed9b42f79eac1901f3b92d979",
+    "date": "2025-12-04T09:47:00Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2588293951"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "6392ff921bce94725f73ff8b1efbe333db3d359fcc046da860664c3c33463e77",
+    "date": "2025-12-04T09:48:03Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2588297327"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "c4a19c31e23842b33bb9fcdcdf5b1f4da1767f7d97151c551eb6964db9b40212",
+    "date": "2025-12-17T07:07:21Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2625856987"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "83e31f7eb5b621c9b6e78eaed37afcaf4c1d229c1377fb336e106fd6b3d63fa2",
+    "date": "2025-12-17T07:08:40Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10557#discussion_r2625859973"
+   }
+  ],
+  "merge_commit": "108c8f7fb89a448afd63b45a862dbe7b6a6fe24a",
+  "merged": "2025-12-17T10:29:24Z",
+  "reviews": [
+   {
+    "author": "abcoathup",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-10-20T03:01:26Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3354915378"
+   },
+   {
+    "author": "abcoathup",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-10-20T03:02:44Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3354916628"
+   },
+   {
+    "author": "abcoathup",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-10-20T03:03:32Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3354917402"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-10-21T15:36:50Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3361438398"
+   },
+   {
+    "author": "rdubois-crypto",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-10-23T21:17:44Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3372776732"
+   },
+   {
+    "author": "SamWilsn",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-10-25T14:56:43Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3380070919"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-11-10T15:07:31Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3443741744"
+   },
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-11-14T20:49:08Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3466762365"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "a19db85da275eea0506064ddd4f2c8868c70ca776efc03cfe4f729b030fee13f",
+    "date": "2025-11-20T08:37:35Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3486330913"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-12-04T09:47:00Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3539012821"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-12-04T09:48:03Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3539016855"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-12-17T07:07:21Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3586312244"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-12-17T07:08:40Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3586315669"
+   },
+   {
+    "author": "g11tech",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2025-12-17T10:28:23Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3587041647"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2025-12-17T10:29:23Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/10557#pullrequestreview-3587046640"
+   }
+  ],
+  "state": "closed",
+  "title": "Add EIP: Precompile for ML-DSA signature verification",
+  "url": "https://github.com/ethereum/EIPs/pull/10557"
+ },
+ "10950": {
+  "author": "Forostovec",
+  "base": "febe0e850bcc7b3b69516d3fa2e869eb89e5371e",
+  "commits": [
+   {
+    "date": "2025-12-18T15:17:46Z",
+    "sha": "5c74762f021e42ee34ca32e9851c62111a8ebdbf",
+    "subject": "Update EIP-8051: align EIP-8051 signature_info length with ML-DSA container"
+   }
+  ],
+  "created": "2025-12-18T15:19:16Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2025-12-18T15:19:42Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/10950#issuecomment-3670817097"
+   }
+  ],
+  "head": "5c74762f021e42ee34ca32e9851c62111a8ebdbf",
+  "inline": [],
+  "merge_commit": "45e0aedd04cecf20415504a796f74299fe52d70d",
+  "merged": "2025-12-18T16:31:15Z",
+  "reviews": [
+   {
+    "author": "simonmasson",
+    "body_sha256": "94919f1ab2c8be0c25ad64c6dd945844ff96f170c930e409c132c67611176176",
+    "date": "2025-12-18T16:30:17Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/10950#pullrequestreview-3593864320"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2025-12-18T16:31:14Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/10950#pullrequestreview-3593869636"
+   }
+  ],
+  "state": "closed",
+  "title": "Update EIP-8051: align EIP-8051 signature_info length with ML-DSA container",
+  "url": "https://github.com/ethereum/EIPs/pull/10950"
+ },
+ "11023": {
+  "author": "isagi-y22",
+  "base": "9d38261150b9cfbf9726ef6fc7786280cec47fbc",
+  "commits": [
+   {
+    "date": "2026-01-05T09:29:29Z",
+    "sha": "0b5fc5a66597af4af7b0937c430d3c2c8c20b1af",
+    "subject": "Update EIP-8051: fix grammar and spelling errors"
+   }
+  ],
+  "created": "2026-01-05T09:30:41Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2026-01-05T09:31:04Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11023#issuecomment-3709612417"
+   }
+  ],
+  "head": "0b5fc5a66597af4af7b0937c430d3c2c8c20b1af",
+  "inline": [],
+  "merge_commit": "240f7f52e92b8bd6525be33d6ab24938b04cb7cd",
+  "merged": "2026-01-07T09:09:27Z",
+  "reviews": [
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-01-07T09:08:37Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11023#pullrequestreview-3633951872"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2026-01-07T09:09:25Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11023#pullrequestreview-3633954524"
+   }
+  ],
+  "state": "closed",
+  "title": "Update EIP-8051: fix grammar and spelling errors",
+  "url": "https://github.com/ethereum/EIPs/pull/11023"
+ },
+ "11034": {
+  "author": "cmende",
+  "base": "36507828d1449d1265dd88730fb61fe2b3eb0cb8",
+  "commits": [
+   {
+    "date": "2026-01-06T15:35:02Z",
+    "sha": "0dc321566b634188200bcf956e9e3bb0e2505d09",
+    "subject": "Correct subject-verb agreement and verb tense in EIP-8013, 8032, 8051"
+   },
+   {
+    "date": "2026-02-08T11:09:22Z",
+    "sha": "620533fb2b9549b71e2ea05ce32043e969c4b040",
+    "subject": "Merge branch 'master' into fixes02"
+   }
+  ],
+  "created": "2026-01-06T15:36:35Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "4dadb5dae14a131065f396bed55e29a5b64ec7010191cf7df130f4113c77afb1",
+    "date": "2026-01-06T15:37:00Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11034#issuecomment-3715165249"
+   }
+  ],
+  "head": "620533fb2b9549b71e2ea05ce32043e969c4b040",
+  "inline": [],
+  "merge_commit": "531be6042b67269ce370beae553cf4684001faaa",
+  "merged": null,
+  "reviews": [
+   {
+    "author": "CPerezz",
+    "body_sha256": "be4b3d91e203e93bde6393ce41b9c9578eb9051951e1b2df69642085423770e7",
+    "date": "2026-01-07T07:24:32Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11034#pullrequestreview-3633650338"
+   },
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-01-07T11:47:52Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11034#pullrequestreview-3634507609"
+   },
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-02-06T14:30:38Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11034#pullrequestreview-3763442583"
+   },
+   {
+    "author": "toenkierz",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-02-08T12:18:02Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11034#pullrequestreview-3769683127"
+   }
+  ],
+  "state": "open",
+  "title": "Update EIP-8013: Correct subject-verb agreement and verb tense in EIP-8013, 8032, 8051",
+  "url": "https://github.com/ethereum/EIPs/pull/11034"
+ },
+ "11037": {
+  "author": "IrshadKohl51",
+  "base": "f074d6e2476830c55163df6d75c03be61f7a62b4",
+  "commits": [
+   {
+    "date": "2026-01-07T01:52:44Z",
+    "sha": "b9face0f66230a71ba1cd10f5fb3aad853c8c12d",
+    "subject": "Update EIP-8051: Fix undefined variable reference"
+   }
+  ],
+  "created": "2026-01-07T01:53:22Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2026-01-07T01:53:42Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11037#issuecomment-3717021401"
+   }
+  ],
+  "head": "b9face0f66230a71ba1cd10f5fb3aad853c8c12d",
+  "inline": [],
+  "merge_commit": "9221fa159f262f59d99d69f0902891502551db8c",
+  "merged": "2026-01-07T11:47:50Z",
+  "reviews": [
+   {
+    "author": "Cassieminkus1",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-01-07T03:11:57Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11037#pullrequestreview-3633196036"
+   },
+   {
+    "author": "Cassieminkus1",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-01-07T03:12:39Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11037#pullrequestreview-3633196864"
+   },
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-01-07T11:46:52Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11037#pullrequestreview-3634504602"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2026-01-07T11:47:49Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11037#pullrequestreview-3634507413"
+   }
+  ],
+  "state": "closed",
+  "title": "Update EIP-8051: Fix undefined variable reference",
+  "url": "https://github.com/ethereum/EIPs/pull/11037"
+ },
+ "11040": {
+  "author": "yyhrnk",
+  "base": "9221fa159f262f59d99d69f0902891502551db8c",
+  "commits": [
+   {
+    "date": "2026-01-07T16:36:21Z",
+    "sha": "6d0d709b18db680eb3f62f5e43012257d9d6e670",
+    "subject": "Update EIP-8051: define ML-DSA beta norm bound"
+   }
+  ],
+  "created": "2026-01-07T16:37:13Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2026-01-07T16:37:37Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11040#issuecomment-3719737733"
+   }
+  ],
+  "head": "6d0d709b18db680eb3f62f5e43012257d9d6e670",
+  "inline": [],
+  "merge_commit": "1ccf659daf5f874b7b56b49c3f2cfafcd2e47605",
+  "merged": "2026-02-06T14:21:13Z",
+  "reviews": [
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-02-06T14:20:18Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11040#pullrequestreview-3763382197"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2026-02-06T14:21:11Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11040#pullrequestreview-3763385966"
+   }
+  ],
+  "state": "closed",
+  "title": "Update EIP-8051: define ML-DSA beta norm bound",
+  "url": "https://github.com/ethereum/EIPs/pull/11040"
+ },
+ "11049": {
+  "author": "BigTennEd223",
+  "base": "251ca7dd04c7dfac19ce22261ab119379d40b126",
+  "commits": [
+   {
+    "date": "2026-01-10T08:35:29Z",
+    "sha": "0754ff8c33c449ae1169a951392f4937ec5eae93",
+    "subject": "Update EIP-8051: link EIP-7932 references"
+   }
+  ],
+  "created": "2026-01-10T08:36:07Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2026-01-10T08:36:27Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11049#issuecomment-3732158732"
+   }
+  ],
+  "head": "0754ff8c33c449ae1169a951392f4937ec5eae93",
+  "inline": [],
+  "merge_commit": "c88d38faaeb1605ce78fd3cd0b2bf0d79a7870aa",
+  "merged": "2026-02-06T14:19:53Z",
+  "reviews": [
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-02-06T14:18:59Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11049#pullrequestreview-3763376447"
+   },
+   {
+    "author": "simonmasson",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-02-06T14:19:26Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11049#pullrequestreview-3763378292"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2026-02-06T14:19:50Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11049#pullrequestreview-3763380174"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2026-02-06T14:20:18Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11049#pullrequestreview-3763382225"
+   }
+  ],
+  "state": "closed",
+  "title": "Update EIP-8051: link EIP-7932 references",
+  "url": "https://github.com/ethereum/EIPs/pull/11049"
+ },
+ "11257": {
+  "author": "Fibonacci747",
+  "base": "4d7af9552edad39b66d82e4ea8403dce563a20be",
+  "commits": [
+   {
+    "date": "2026-02-04T14:04:31Z",
+    "sha": "fbcef2527edca97e68ff47bf3829132b68da1581",
+    "subject": "Update EIP-8051: align MLDSA precompile names"
+   }
+  ],
+  "created": "2026-02-04T14:04:45Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b24cbfcfa4764bb6aa317115a7653bda8f86cfa2a83a5d564f6a8f8f3ba0b48b",
+    "date": "2026-02-04T14:05:06Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11257#issuecomment-3847667556"
+   },
+   {
+    "author": "simonmasson",
+    "body_sha256": "c7c41f728f3418a3a4d56eaa1606ce79ac538d6fc4d6b744d3b016b22d60598a",
+    "date": "2026-02-06T14:15:35Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11257#issuecomment-3860717342"
+   }
+  ],
+  "head": "fbcef2527edca97e68ff47bf3829132b68da1581",
+  "inline": [],
+  "merge_commit": "9d67ea2d05839c3eabb35b85d7e2373dc28d4406",
+  "merged": null,
+  "reviews": [],
+  "state": "closed",
+  "title": "Update EIP-8051: align MLDSA precompile names",
+  "url": "https://github.com/ethereum/EIPs/pull/11257"
+ },
+ "11258": {
+  "author": "grumi54",
+  "base": "4d7af9552edad39b66d82e4ea8403dce563a20be",
+  "commits": [
+   {
+    "date": "2026-02-04T14:20:43Z",
+    "sha": "c4cc3488dfe8fa18f6ea3f23d5257e9703f32387",
+    "subject": "Fix precompile naming in specification table"
+   }
+  ],
+  "created": "2026-02-04T14:21:52Z",
+  "general": [
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2026-02-04T14:22:19Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/11258#issuecomment-3847757413"
+   }
+  ],
+  "head": "c4cc3488dfe8fa18f6ea3f23d5257e9703f32387",
+  "inline": [],
+  "merge_commit": "27647e64f40ceadddcffe105dfc043dc278b27cb",
+  "merged": "2026-02-06T14:19:03Z",
+  "reviews": [
+   {
+    "author": "simonmasson",
+    "body_sha256": "be4b3d91e203e93bde6393ce41b9c9578eb9051951e1b2df69642085423770e7",
+    "date": "2026-02-06T14:17:58Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11258#pullrequestreview-3763372037"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2026-02-06T14:19:01Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/11258#pullrequestreview-3763376535"
+   }
+  ],
+  "state": "closed",
+  "title": "Update EIP-8051: Fix precompile naming in specification table",
+  "url": "https://github.com/ethereum/EIPs/pull/11258"
+ },
+ "12856": {
+  "author": "akrusz",
+  "base": "430e1563bfa9825a9b0d724d15a557196815e255",
+  "commits": [
+   {
+    "date": "2026-12-07T21:34:21Z",
+    "sha": "e6c47dd1abdab195956d41ac1938a1f657d3af84",
+    "subject": "Update EIP-8051: tr is 64 bytes, expanded public key is 20544 bytes"
+   },
+   {
+    "date": "2026-12-07T22:19:23Z",
+    "sha": "38d8ed2d32deca00c869aed64660e1e8af5fd247",
+    "subject": "Update EIP-8051: link the first mention of EIP-7932"
+   }
+  ],
+  "created": "2026-12-07T21:34:31Z",
+  "general": [
+   {
+    "author": "github-actions[bot]",
+    "body_sha256": "b78cadc0d72e5d88bd7d75d7ee2c44c1e2c9fd5ae7f6ae90ed28596b8bfa8cd0",
+    "date": "2026-12-07T21:44:05Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/12856#issuecomment-7497074901"
+   }
+  ],
+  "head": "38d8ed2d32deca00c869aed64660e1e8af5fd247",
+  "inline": [],
+  "merge_commit": null,
+  "merged": null,
+  "reviews": [],
+  "state": "open",
+  "title": "Update EIP-8051: tr is 64 bytes, expanded public key is 20544 bytes",
+  "url": "https://github.com/ethereum/EIPs/pull/12856"
+ },
+ "12883": {
+  "author": "rdubois-crypto",
+  "base": "8f98797088b5383c6ed99727c44322bf453a813d",
+  "commits": [
+   {
+    "date": "2026-12-09T10:01:49Z",
+    "sha": "765ebd4ed50103e02f0484de6f6b18ae525a4a05",
+    "subject": "Update EIP-8051: restrict to ML-DSA-65 and ML-DSA-87 with FIPS 204 encodings"
+   },
+   {
+    "date": "2026-12-09T10:11:43Z",
+    "sha": "3eee3cca8acc73c1a11b1b366f7cace23ba81c94",
+    "subject": "Update EIP-8051: restrict to ML-DSA-65 and ML-DSA-87 with FIPS 204 encodings"
+   },
+   {
+    "date": "2026-12-09T14:04:50Z",
+    "sha": "a14856ad5022f7845f103e413bf4f2681bbcfa54",
+    "subject": "Update EIP-8051: restrict to ML-DSA-65 and ML-DSA-87 with FIPS 204 encodings"
+   }
+  ],
+  "created": "2026-12-09T14:12:57Z",
+  "general": [
+   {
+    "author": "siriusthemaster",
+    "body_sha256": "0f49e1ac255e4d4ef1e073414a77752a89b088bc72ab25fc1d0f5eda379edca7",
+    "date": "2026-12-10T11:01:21Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/12883#issuecomment-7583783108"
+   },
+   {
+    "author": "rdubois-crypto",
+    "body_sha256": "f9c081696419a303d46c1b494f310fb129cb07deac3c834a8a7f99ee1b599f3d",
+    "date": "2026-12-10T15:13:33Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/12883#issuecomment-7590649967"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "b34161ea44bd4ead1af2c708e29a86f96b18e8a3c69bb99e10a66bed101c0846",
+    "date": "2026-12-10T21:16:07Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/12883#issuecomment-7600698410"
+   }
+  ],
+  "head": "a14856ad5022f7845f103e413bf4f2681bbcfa54",
+  "inline": [
+   {
+    "author": "SirSpudlington",
+    "body_sha256": "66b1c27dcf80f9d05be0f230649b8874c85a5940172ea81e01cebb760d3caadc",
+    "date": "2026-12-10T21:13:58Z",
+    "state": null,
+    "url": "https://github.com/ethereum/EIPs/pull/12883#discussion_r4879319075"
+   }
+  ],
+  "merge_commit": "bdec619add117cc7d79d21a0d6551216016b4104",
+  "merged": "2026-12-10T21:16:51Z",
+  "reviews": [
+   {
+    "author": "SirSpudlington",
+    "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "date": "2026-12-10T21:15:36Z",
+    "state": "COMMENTED",
+    "url": "https://github.com/ethereum/EIPs/pull/12883#pullrequestreview-6288389323"
+   },
+   {
+    "author": "eth-bot",
+    "body_sha256": "1df25a272e3a1b3b784a0ff8cb82e8d49b526e75cafafac49bb7aa4884a561fe",
+    "date": "2026-12-10T21:16:48Z",
+    "state": "APPROVED",
+    "url": "https://github.com/ethereum/EIPs/pull/12883#pullrequestreview-6288428114"
+   }
+  ],
+  "state": "closed",
+  "title": "Update EIP-8051: Eip 8051 mldsa65 87",
+  "url": "https://github.com/ethereum/EIPs/pull/12883"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "sha": "90057c79865445b7aaacd80698d5e67532aef6fd",
+ "subject": "Update EIP-8425: move migration and seed recovery from EIP-8298 to EIP-7851",
+ "paths": [
+  "EIPS/eip-8425.md",
+  "assets/eip-8425/README.md",
+  "assets/eip-8425/generate_vector.py",
+  "assets/eip-8425/recovery.py",
+  "assets/eip-8425/test_recovery.py",
+  "assets/eip-8425/witness.py",
+  "assets/eip-8425/zk/guest/src/main.rs",
+  "assets/eip-8425/zk/guest/src/witness.rs",
+  "assets/eip-8425/zk/host/src/lib.rs",
+  "assets/eip-8425/zk/host/src/main.rs",
+  "assets/eip-8425/zk/host/tests/derivation.rs",
+  "assets/eip-8425/zk/host/tests/receipt.rs",
+  "assets/eip-8425/zk/image-id.hex"
+ ]
+}

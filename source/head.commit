@@ -1,0 +1,6 @@
+tree 2b65201e1c9a7c255a313e14892f3104a97ab1a5
+parent b65a019600003b4dd7e8a4b39bc7961f7edecd95
+author Sirius <210255227+siriusthemaster@users.noreply.github.com> 1797274428 +0100
+committer Sirius <210255227+siriusthemaster@users.noreply.github.com> 1797274428 +0100
+
+Update EIP-8051: add negative KAT vectors (hint encoding, z norm bound, lengths, context)

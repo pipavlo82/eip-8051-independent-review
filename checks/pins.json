@@ -1,0 +1,86 @@
+{
+  "abi/LICENSE": [
+    "c95bae1d1ce0235ecccd3560b772ec1efb97f348a79f0fbe0a634f0c2ccefe2c",
+    "https://raw.githubusercontent.com/trustless-ai/semantic-abi/d15c666dfccff17f7350fe97d2fc7b71cb2cbaee/LICENSE"
+  ],
+  "abi/runner/src/classes.mjs": [
+    "d8f0ae249e4d3f6ac56694f8cabc15de8bc5b678c1156fc01e060cd4c0b50374",
+    "https://raw.githubusercontent.com/trustless-ai/semantic-abi/d15c666dfccff17f7350fe97d2fc7b71cb2cbaee/runner/src/classes.mjs"
+  ],
+  "abi/runner/src/linker.mjs": [
+    "bae8e519361989bfadbb5d226cb9940255cd954c60b40ba42136a2b11161d391",
+    "https://raw.githubusercontent.com/trustless-ai/semantic-abi/d15c666dfccff17f7350fe97d2fc7b71cb2cbaee/runner/src/linker.mjs"
+  ],
+  "abi/runner/src/manifest.mjs": [
+    "04b71bce59b731f4834099e53c7360998dc4e56ee1e3a5144f8c17ca10e6125e",
+    "https://raw.githubusercontent.com/trustless-ai/semantic-abi/d15c666dfccff17f7350fe97d2fc7b71cb2cbaee/runner/src/manifest.mjs"
+  ],
+  "cr/LICENSE": [
+    "fa7fe2e14249d2da31c0d2a0bbefc17a1994a93b42ae652a3dab450b6f1c0251",
+    "https://raw.githubusercontent.com/pipavlo82/crystal-receipt/45b46bf7df3a60b32583291f577a36bf19d22f00/LICENSE"
+  ],
+  "cr/src/receiptos/challenge/canonical-identity-json.ts": [
+    "6f141a1814949392b7d253ae392ddb4dca11cd2866bfbcd02619ee821698b6eb",
+    "https://raw.githubusercontent.com/pipavlo82/crystal-receipt/45b46bf7df3a60b32583291f577a36bf19d22f00/src/receiptos/challenge/canonical-identity-json.ts"
+  ],
+  "cr/src/receiptos/challenge/transformation-stability-coverage-normalizer-authority.ts": [
+    "3271829c394e88ed4169aba5054c0fdd533dab8ab136f9ec79853d3bf1c582cd",
+    "https://raw.githubusercontent.com/pipavlo82/crystal-receipt/45b46bf7df3a60b32583291f577a36bf19d22f00/src/receiptos/challenge/transformation-stability-coverage-normalizer-authority.ts"
+  ],
+  "cr/src/receiptos/challenge/transformation-stability-coverage.ts": [
+    "8f518979d503157545d6319cb9be9caff59f975ebbae760af477b13d8b69c757",
+    "https://raw.githubusercontent.com/pipavlo82/crystal-receipt/45b46bf7df3a60b32583291f577a36bf19d22f00/src/receiptos/challenge/transformation-stability-coverage.ts"
+  ],
+  "cr/src/receiptos/challenge/transformation-stability.ts": [
+    "9346436b6413eeb3d96a4d5208d3fb73e3ba532a80028cfd8a0252a6522286ea",
+    "https://raw.githubusercontent.com/pipavlo82/crystal-receipt/45b46bf7df3a60b32583291f577a36bf19d22f00/src/receiptos/challenge/transformation-stability.ts"
+  ],
+  "prf/LICENSE": [
+    "11d93abd8b3371d3d3dbc536e11e132f3482dc6334eca0006601cfd58229253e",
+    "https://raw.githubusercontent.com/pipavlo82/protected-relation-fixtures/fac26d2e8346aeab08194343b78c345d235c6935/LICENSE"
+  ],
+  "prf/tools/relation_discrimination.py": [
+    "c3df8f7a9b6706939331851b55e3191e1e5e19ad234ca784f3b6f688388b7faa",
+    "https://raw.githubusercontent.com/pipavlo82/protected-relation-fixtures/fac26d2e8346aeab08194343b78c345d235c6935/tools/relation_discrimination.py"
+  ],
+  "rv/LICENSE": [
+    "fa7fe2e14249d2da31c0d2a0bbefc17a1994a93b42ae652a3dab450b6f1c0251",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/LICENSE"
+  ],
+  "rv/conformance/rvr-v0/adapter.py": [
+    "03505efc8ee993f118fad2c71f706870d25de0da61a393a1f18f7b310bded235",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/adapter.py"
+  ],
+  "rv/conformance/rvr-v0/expected.json": [
+    "0ed23ee3530df93dde2f879981d28ddb3f60fc250c8652d109dd65fdb22193ce",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/expected.json"
+  ],
+  "rv/conformance/rvr-v0/mutants.json": [
+    "d5d16cc53ec0d9be53968d7ffc01fe019cb8b2630390c04431f6ee9f54edf847",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/mutants.json"
+  ],
+  "rv/conformance/rvr-v0/rvr-generic-sha256-equals-v0.profile.schema.json": [
+    "ecded96c5f58f7057e2c5c0b6d9789942a9a7bf600f4a453387e99f8406e7baf",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/rvr-generic-sha256-equals-v0.profile.schema.json"
+  ],
+  "rv/conformance/rvr-v0/rvr.schema.json": [
+    "97799403d8eb96c046930396c39e0f1c3e76d6c35fd0435937446ce844bd4dae",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/rvr.schema.json"
+  ],
+  "rv/conformance/rvr-v0/vectors.json": [
+    "170fc62576fa8edb22073f73b28d9ac0deff26451ef651378839cd458da7312f",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/vectors.json"
+  ],
+  "rv/conformance/rvr-v0/verification-profile-manifest.schema.json": [
+    "148afeb484d3866c1caae82e574182c1b748dd461dfaeb1d8095ecf4905690c1",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/verification-profile-manifest.schema.json"
+  ],
+  "rv/conformance/rvr-v0/verification-profile.json": [
+    "23cac7eb86aca7a8cc0422985f598b67dd3fe758bd2321f6bcbc5ab2f1c2d8ab",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/conformance/rvr-v0/verification-profile.json"
+  ],
+  "rv/docs/spec/RECOMPUTABLE_VERIFICATION_RECEIPTS_V0.md": [
+    "81077ddbf50624bc70941cf53a4f542604e926a653d7fcb3a36310ff5430b973",
+    "https://raw.githubusercontent.com/pipavlo82/recomputable-verification-receipts/d050d263918303c080b48f60f876bb599278d864/docs/spec/RECOMPUTABLE_VERIFICATION_RECEIPTS_V0.md"
+  ]
+}

@@ -1,0 +1,7 @@
+* text eol=lf
+*.rsp -diff
+*.patch -diff
+evm/engine/** linguist-vendored
+checks/vendor/** linguist-vendored
+source/** linguist-vendored
+results/** linguist-generated

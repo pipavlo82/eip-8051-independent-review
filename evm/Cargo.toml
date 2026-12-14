@@ -1,0 +1,9 @@
+[package]
+name="eip8051-local"
+version="0.1.0"
+edition="2021"
+[dependencies]
+evm={path="engine"}
+primitive-types="0.13"
+hex="0.4"
+libcrux-ml-dsa={version="=0.0.10",default-features=false,features=["mldsa65","mldsa87"]}

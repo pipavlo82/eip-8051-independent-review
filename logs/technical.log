@@ -1,0 +1,29 @@
+65.neg.13 [[3, 48, -524168]] True
+65.neg.14 [[0, 94, -524143], [2, 57, -524179]] True
+87.neg.13 [[2, 149, 524219]] True
+87.neg.14 [[0, 193, 524177]] True
+independent trace 460
+Dual verify checks 470 length-only 16 all matched
+644 Counter({'ONE': 408, 'ZERO': 160, 'ERROR': 72, 'EMPTY': 4}) Counter({('CALL', 17128): 141, ('CALL', 27128): 141, ('STATICCALL', 17125): 141, ('STATICCALL', 27125): 141, ('CALL', 40128): 24, ('STATICCALL', 40125): 24, ('CALL', 40131): 2, ('CALL', 17127): 2, ('CALL', 17131): 2, ('CALL', 2628): 2, ('CALL', 27127): 2, ('CALL', 27131): 2, ('STATICCALL', 40128): 2, ('STATICCALL', 17124): 2, ('STATICCALL', 17128): 2, ('STATICCALL', 2625): 2, ('STATICCALL', 27124): 2, ('STATICCALL', 27128): 2, ('CALL', 17130): 1, ('CALL', 17132): 1, ('CALL', 27130): 1, ('CALL', 27132): 1, ('STATICCALL', 17127): 1, ('STATICCALL', 17129): 1, ('STATICCALL', 27127): 1, ('STATICCALL', 27129): 1})
+mutations Counter({'SEMANTIC_KILL': 12, 'SURVIVOR': 5, 'EQUIVALENT': 1})
+capacity SURVIVOR 0 ['65.h.capacity', '87.h.capacity']
+decrease SURVIVOR 0 ['65.h.badcount', '87.h.badcount']
+duplicate SURVIVOR 0 ['65.h.duplicate', '87.h.duplicate']
+order SEMANTIC_KILL 2 ['65.h.descending', '87.h.descending']
+padding SEMANTIC_KILL 4 ['65.h.middlepad', '87.h.middlepad']
+only_first_padding SEMANTIC_KILL 2 ['65.h.middlepad', '87.h.middlepad']
+hint_combined SEMANTIC_KILL 6 ['65.h.duplicate', '65.h.descending', '65.h.badcount']
+norm SEMANTIC_KILL 4 ['65.z.-524092', '65.z.-524093', '65.z.524092']
+norm_equal SURVIVOR 0 ['65.z.-524092', '65.z.524092', '87.z.-524168']
+norm_tight SEMANTIC_KILL 1 ['65.z.-524091', '65.z.524091', '87.z.-524167']
+norm_equivalent EQUIVALENT 0 []
+final_equality SEMANTIC_KILL 28 []
+context61 SEMANTIC_KILL 202 []
+no_prefix SEMANTIC_KILL 200 []
+length_min SEMANTIC_KILL 2 []
+selector SURVIVOR 0 ['65.set', '87.set']
+infer_set SEMANTIC_KILL 2 ['65.set', '87.set']
+wrong_set SEMANTIC_KILL 202 ['65.set', '87.set']
+Git trees, patch, FIPS UseHint, EVM tuples, cross-layer equality matched
+MATCH for 11 technical products. Raw diagnostic stderr and build provenance retained separately.
+PASS_SCOPED

@@ -1,0 +1,42 @@
+{
+  "credit.rs": {
+    "url": "https://raw.githubusercontent.com/gluwa/creditcoin3/0d8a7a87a928319b3b980c7fb0e5fdd28165396d/precompiles/pq-signatures/src/lib.rs",
+    "sha256": "589a1607a1826a7a5e7faa99f7e8faab8bca2a2d705ebcb7f4504ecbc191a6ed",
+    "size": 9057
+  },
+  "manifest.toml": {
+    "url": "https://raw.githubusercontent.com/gluwa/creditcoin3/0d8a7a87a928319b3b980c7fb0e5fdd28165396d/precompiles/pq-signatures/Cargo.toml",
+    "sha256": "9ba1a2323bfabf7ee79ac24f71b25562145451ca2e3279b2dbc7cd21a3c194d2",
+    "size": 1455
+  },
+  "caller.sol": {
+    "url": "https://raw.githubusercontent.com/gluwa/creditcoin3/0d8a7a87a928319b3b980c7fb0e5fdd28165396d/precompiles/pq-signatures/solidity/PqSignatures.sol",
+    "sha256": "b62d90d779c31ef1227e485ab2aff55feda122be674218ac143b68a4cd17daef",
+    "size": 3436
+  },
+  "runtime.rs": {
+    "url": "https://raw.githubusercontent.com/gluwa/creditcoin3/0d8a7a87a928319b3b980c7fb0e5fdd28165396d/runtime/src/precompiles.rs",
+    "sha256": "a947bec7aba7bbd769e2d1409ea0916f25d0a45dcfdeb18f34871e8ad58c4f96",
+    "size": 5233
+  },
+  "cc.lock": {
+    "url": "https://raw.githubusercontent.com/gluwa/creditcoin3/0d8a7a87a928319b3b980c7fb0e5fdd28165396d/Cargo.lock",
+    "sha256": "cc47859331fec70d9785882c565b1d9f20ca7cd49b119d7fb647ebf4f9eb2f27",
+    "size": 443942
+  },
+  "cc.toml": {
+    "url": "https://raw.githubusercontent.com/gluwa/creditcoin3/0d8a7a87a928319b3b980c7fb0e5fdd28165396d/Cargo.toml",
+    "sha256": "2fbd51213f28157f80fa7049c95f04c03ed7d58a998736e862f6ecb44d482f5c",
+    "size": 24461
+  },
+  "ccruntime.rs": {
+    "url": "https://raw.githubusercontent.com/gluwa/creditcoin3/0d8a7a87a928319b3b980c7fb0e5fdd28165396d/runtime/src/lib.rs",
+    "sha256": "9be78300301f6df145972efdea184faad5984081a4f065d636d68e83fb71cc25",
+    "size": 150942
+  },
+  "evm.tar.gz": {
+    "url": "https://codeload.github.com/rust-ethereum/evm/tar.gz/16b84c10b080cc9efa2e855c5b959cef5bd4ec0a",
+    "sha256": "cb58b035a4ac51a1d5c8b8b5744956ab058b2477255c2647b9a38ea7f7e8c710",
+    "size": 97462
+  }
+}

@@ -1,0 +1,78 @@
+[
+ {
+  "sha": "88073e38bd84b62ecfdaa58e375610534c666b99",
+  "path": "EIPS/eip-dilithium.md",
+  "sha256": "37f6b796c5cebf032f8c1c2ac0df4921899e15f2be30fae19012fd76d1b72d23",
+  "tree": "ad6c25db5b3f78deb2e4068925f2f6e0e46d5e69",
+  "date": "2025-10-15T15:16:30+02:00",
+  "wording": {
+   "156": "    - If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "157": "    - If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "160": "- Insufficient gas has been provided.",
+   "161": "- Invalid input length (not compliant to described input)",
+   "176": "    - If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "177": "    - If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "180": "- Insufficient gas has been provided.",
+   "181": "- Invalid input length (not compliant to described input)",
+   "231": "        return ExecutionAddress(keccak256(pubkey)[12:])",
+   "243": "        return ExecutionAddress(keccak256(pubkey)[12:])"
+  }
+ },
+ {
+  "sha": "ad2f185f5f07ec1fbf9ae59e51338782337f3119",
+  "path": "EIPS/eip-8051.md",
+  "sha256": "fc9c949c5483771455295fe5050181c0b332e4dcd8f6e1ee31c77863a76f29c9",
+  "tree": "4b7bfac885e8da38bc82aa3b52e9c111eccedc31",
+  "date": "2025-10-20T14:10:08+02:00",
+  "wording": {
+   "161": "    * If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "162": "    * If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "166": "* Insufficient gas has been provided.",
+   "167": "* Invalid input length (not compliant to described input)",
+   "182": "    * If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "183": "    * If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "187": "* Insufficient gas has been provided.",
+   "188": "* Invalid input length (not compliant to described input)",
+   "236": "        return ExecutionAddress(keccak256(pubkey)[12:])",
+   "249": "        return ExecutionAddress(keccak256(pubkey)[12:])"
+  }
+ },
+ {
+  "sha": "017fbe76b8be9a86bb5ba8678e397775862950ea",
+  "path": "EIPS/eip-8051.md",
+  "sha256": "3635619a2cea1ec30e4bac88daeb5f1d6be8e1600f4f2d80e2e1972aae871f58",
+  "tree": "437a5a71fe4108477b53ac2cf61bec3c5b279b93",
+  "date": "2025-11-01T15:20:29+01:00",
+  "wording": {
+   "163": "    * If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "164": "    * If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "168": "* Insufficient gas has been provided.",
+   "169": "* Invalid input length (not compliant to described input)",
+   "184": "    * If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "185": "    * If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "189": "* Insufficient gas has been provided.",
+   "190": "* Invalid input length (not compliant to described input)",
+   "230": "    return pubkey",
+   "244": "    return pubkey"
+  }
+ },
+ {
+  "sha": "31e6ab011ccbdb30c327cc14638556dfcd8cd19e",
+  "path": "EIPS/eip-8051.md",
+  "sha256": "ef1c47de4a0f0eb76a360ff8bb3b4ed4191f1fbaddb5ae411ed7fa86d4b7c79e",
+  "tree": "34d9fbe917aeb01e8be8c76164012813c7f990e8",
+  "date": "2025-12-17T10:35:05+01:00",
+  "wording": {
+   "164": "    * If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "165": "    * If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "169": "* Insufficient gas has been provided.",
+   "170": "* Invalid input length (not compliant to described input)",
+   "185": "    * If the algorithm process succeeds, it returns 1 in 32 bytes format.",
+   "186": "    * If the algorithm process fails, it returns 0 in 32 bytes format.",
+   "190": "* Insufficient gas has been provided.",
+   "191": "* Invalid input length (not compliant to described input)",
+   "231": "    return pubkey",
+   "245": "    return pubkey"
+  }
+ }
+]

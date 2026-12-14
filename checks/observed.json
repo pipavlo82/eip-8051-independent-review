@@ -1,0 +1,1046 @@
+{
+  "evm_sha256": "4d36fd8df32c4d3dbd2ab15be0f82bbe1a34fc88365fd64ca2e03d0d68ab49dd",
+  "rows": {
+    "65/CALL/alternative/call": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "COMPARISON_RECORDED",
+          "scope": "65/CALL/alternative/call/9db105affb26f8f57e0dabe238b7118accf7361bb677314320393a1e6534bd40/3a24c722d34e08635a447281b6e0c45e533b95ef31f944cc5321ec3493fd27b9/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/bbc629186d30ca68dc265c0c62e2f7316d2e4a0e87a1cc9b573b36fd497e78f8",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "violation"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40131,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "9db105affb26f8f57e0dabe238b7118accf7361bb677314320393a1e6534bd40",
+        "evidenceSetDigest": "3a24c722d34e08635a447281b6e0c45e533b95ef31f944cc5321ec3493fd27b9",
+        "outcome": "REFUTED",
+        "reasonCode": "rvr.v0.digest_mismatch",
+        "resultDigest": "bbc629186d30ca68dc265c0c62e2f7316d2e4a0e87a1cc9b573b36fd497e78f8",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "VIOLATED",
+      "replay": {
+        "canonicalResultDigest": "bbc629186d30ca68dc265c0c62e2f7316d2e4a0e87a1cc9b573b36fd497e78f8",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 17131,
+          "return_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "returndatasize": 32,
+          "slot": 0,
+          "success": 1
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x27"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.synthetic.zero"
+      ]
+    },
+    "65/CALL/alternative/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "65/CALL/alternative/decision/fe7769725d0d0052af3903bf93b8a9954c361c99ea8a72a83247e4033da3e3b5/774d01cc44a15b49c1176fc626e017bca07334f619e619e6b2988256d58e83cd/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/e7a47906346e6460be7a49706e2efa6b1d5ef5ab0d19e48b4d1298371b8eb12f",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "fe7769725d0d0052af3903bf93b8a9954c361c99ea8a72a83247e4033da3e3b5",
+        "evidenceSetDigest": "774d01cc44a15b49c1176fc626e017bca07334f619e619e6b2988256d58e83cd",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "e7a47906346e6460be7a49706e2efa6b1d5ef5ab0d19e48b4d1298371b8eb12f",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "e7a47906346e6460be7a49706e2efa6b1d5ef5ab0d19e48b4d1298371b8eb12f",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x27"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.synthetic.zero"
+      ]
+    },
+    "65/CALL/identity/call": {
+      "bridge": {
+        "call": true,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "CALL_OBSERVATIONS_EQUAL",
+          "scope": "65/CALL/identity/call/9db105affb26f8f57e0dabe238b7118accf7361bb677314320393a1e6534bd40/37695bc2beb31952e4cc6e0c4c10264d11ac3a64a9834e238a52aa2fb44b8218/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/b2af70375d7ca9d0f9ee439f6696c1a514c7e7e0905ba8c8233ad8d1ad21aa60",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40131,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "9db105affb26f8f57e0dabe238b7118accf7361bb677314320393a1e6534bd40",
+        "evidenceSetDigest": "37695bc2beb31952e4cc6e0c4c10264d11ac3a64a9834e238a52aa2fb44b8218",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "b2af70375d7ca9d0f9ee439f6696c1a514c7e7e0905ba8c8233ad8d1ad21aa60",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "b2af70375d7ca9d0f9ee439f6696c1a514c7e7e0905ba8c8233ad8d1ad21aa60",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40131,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x25"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.neg.15"
+      ]
+    },
+    "65/CALL/identity/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "65/CALL/identity/decision/fe7769725d0d0052af3903bf93b8a9954c361c99ea8a72a83247e4033da3e3b5/774d01cc44a15b49c1176fc626e017bca07334f619e619e6b2988256d58e83cd/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/e7a47906346e6460be7a49706e2efa6b1d5ef5ab0d19e48b4d1298371b8eb12f",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "fe7769725d0d0052af3903bf93b8a9954c361c99ea8a72a83247e4033da3e3b5",
+        "evidenceSetDigest": "774d01cc44a15b49c1176fc626e017bca07334f619e619e6b2988256d58e83cd",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "e7a47906346e6460be7a49706e2efa6b1d5ef5ab0d19e48b4d1298371b8eb12f",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "e7a47906346e6460be7a49706e2efa6b1d5ef5ab0d19e48b4d1298371b8eb12f",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x25"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.neg.15"
+      ]
+    },
+    "65/STATICCALL/alternative/call": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "COMPARISON_RECORDED",
+          "scope": "65/STATICCALL/alternative/call/d6d4b030a624b7672d8ae0ec54708a9bf6fe8072ff7fe4bf41f5354ed6049738/d3a0c7c8c7ceab247420c1c32209d444227d7d6378883c1f1195acedb398fc23/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/c5742c774589118e1be1436d5c6a85942bf4f45ff5509bc6437b8dac0a7ee95a",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "violation"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40128,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "d6d4b030a624b7672d8ae0ec54708a9bf6fe8072ff7fe4bf41f5354ed6049738",
+        "evidenceSetDigest": "d3a0c7c8c7ceab247420c1c32209d444227d7d6378883c1f1195acedb398fc23",
+        "outcome": "REFUTED",
+        "reasonCode": "rvr.v0.digest_mismatch",
+        "resultDigest": "c5742c774589118e1be1436d5c6a85942bf4f45ff5509bc6437b8dac0a7ee95a",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "VIOLATED",
+      "replay": {
+        "canonicalResultDigest": "c5742c774589118e1be1436d5c6a85942bf4f45ff5509bc6437b8dac0a7ee95a",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 17128,
+          "return_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "returndatasize": 32,
+          "slot": 0,
+          "success": 1
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x27"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.synthetic.zero"
+      ]
+    },
+    "65/STATICCALL/alternative/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "65/STATICCALL/alternative/decision/05aff88d4603efab7789d3148955b970416793b7470fa46a736f4e7f4baae22b/61ea448a428091956f71353fcd835709ee51523ba13641915c9d17c5e2d2947a/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/0fa13fb9749616ad1865b53035979783a083a7cde63c52908f5880bfdcecdeb9",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "05aff88d4603efab7789d3148955b970416793b7470fa46a736f4e7f4baae22b",
+        "evidenceSetDigest": "61ea448a428091956f71353fcd835709ee51523ba13641915c9d17c5e2d2947a",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "0fa13fb9749616ad1865b53035979783a083a7cde63c52908f5880bfdcecdeb9",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "0fa13fb9749616ad1865b53035979783a083a7cde63c52908f5880bfdcecdeb9",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x27"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.synthetic.zero"
+      ]
+    },
+    "65/STATICCALL/identity/call": {
+      "bridge": {
+        "call": true,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "CALL_OBSERVATIONS_EQUAL",
+          "scope": "65/STATICCALL/identity/call/d6d4b030a624b7672d8ae0ec54708a9bf6fe8072ff7fe4bf41f5354ed6049738/7266593221360de4b5fc8a0063ac7360d902331f52590de48eb8b432fcb53744/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/278130237f71f32ee0beeed0baa79d08340dde4c425df4319aea4e59d1601c88",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40128,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "d6d4b030a624b7672d8ae0ec54708a9bf6fe8072ff7fe4bf41f5354ed6049738",
+        "evidenceSetDigest": "7266593221360de4b5fc8a0063ac7360d902331f52590de48eb8b432fcb53744",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "278130237f71f32ee0beeed0baa79d08340dde4c425df4319aea4e59d1601c88",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "278130237f71f32ee0beeed0baa79d08340dde4c425df4319aea4e59d1601c88",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40128,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x25"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.neg.15"
+      ]
+    },
+    "65/STATICCALL/identity/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "65/STATICCALL/identity/decision/05aff88d4603efab7789d3148955b970416793b7470fa46a736f4e7f4baae22b/61ea448a428091956f71353fcd835709ee51523ba13641915c9d17c5e2d2947a/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/0fa13fb9749616ad1865b53035979783a083a7cde63c52908f5880bfdcecdeb9",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "05aff88d4603efab7789d3148955b970416793b7470fa46a736f4e7f4baae22b",
+        "evidenceSetDigest": "61ea448a428091956f71353fcd835709ee51523ba13641915c9d17c5e2d2947a",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "0fa13fb9749616ad1865b53035979783a083a7cde63c52908f5880bfdcecdeb9",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "0fa13fb9749616ad1865b53035979783a083a7cde63c52908f5880bfdcecdeb9",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "65/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x25",
+        "0x25"
+      ],
+      "source_ids": [
+        "65.neg.15",
+        "65.neg.15"
+      ]
+    },
+    "87/CALL/alternative/call": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "COMPARISON_RECORDED",
+          "scope": "87/CALL/alternative/call/eaa269d948167834599ab6570b9e2bf210febec6747b5e4aaad059e8573c2c96/e1658ca5978ae93de1878cd4bd2a46889fff1032eac17f9f5b466db6356d6069/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/9e772a6b096448fe227ea343c1e51f25d7103c75788112281c52dc2e0df47cfa",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "violation"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40131,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "eaa269d948167834599ab6570b9e2bf210febec6747b5e4aaad059e8573c2c96",
+        "evidenceSetDigest": "e1658ca5978ae93de1878cd4bd2a46889fff1032eac17f9f5b466db6356d6069",
+        "outcome": "REFUTED",
+        "reasonCode": "rvr.v0.digest_mismatch",
+        "resultDigest": "9e772a6b096448fe227ea343c1e51f25d7103c75788112281c52dc2e0df47cfa",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "VIOLATED",
+      "replay": {
+        "canonicalResultDigest": "9e772a6b096448fe227ea343c1e51f25d7103c75788112281c52dc2e0df47cfa",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 27131,
+          "return_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "returndatasize": 32,
+          "slot": 0,
+          "success": 1
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x28"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.synthetic.zero"
+      ]
+    },
+    "87/CALL/alternative/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "87/CALL/alternative/decision/f7a37a1e26ca4f4c9f5764714070b5186840341c394c48e90ed1902c889def94/bfe25d24c2a13fe7b5c75bb159acfae190f62062b7b0ae7488103caaa7b1b493/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/da10bef073d48b2d13e92fad38687c7bb6de76b6c2e39250e62828145fc5033b",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "f7a37a1e26ca4f4c9f5764714070b5186840341c394c48e90ed1902c889def94",
+        "evidenceSetDigest": "bfe25d24c2a13fe7b5c75bb159acfae190f62062b7b0ae7488103caaa7b1b493",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "da10bef073d48b2d13e92fad38687c7bb6de76b6c2e39250e62828145fc5033b",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "da10bef073d48b2d13e92fad38687c7bb6de76b6c2e39250e62828145fc5033b",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x28"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.synthetic.zero"
+      ]
+    },
+    "87/CALL/identity/call": {
+      "bridge": {
+        "call": true,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "CALL_OBSERVATIONS_EQUAL",
+          "scope": "87/CALL/identity/call/eaa269d948167834599ab6570b9e2bf210febec6747b5e4aaad059e8573c2c96/fb6742977fe81a5979f185a6607bb2618f4d279c270c44b9e6ca10cb077b4923/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/2de2da722d5c3f6e21dcc8470527df3c801626dd84d4c64b7db07d5acb69bff0",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40131,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "eaa269d948167834599ab6570b9e2bf210febec6747b5e4aaad059e8573c2c96",
+        "evidenceSetDigest": "fb6742977fe81a5979f185a6607bb2618f4d279c270c44b9e6ca10cb077b4923",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "2de2da722d5c3f6e21dcc8470527df3c801626dd84d4c64b7db07d5acb69bff0",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "2de2da722d5c3f6e21dcc8470527df3c801626dd84d4c64b7db07d5acb69bff0",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40131,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x26"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.neg.15"
+      ]
+    },
+    "87/CALL/identity/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "87/CALL/identity/decision/f7a37a1e26ca4f4c9f5764714070b5186840341c394c48e90ed1902c889def94/bfe25d24c2a13fe7b5c75bb159acfae190f62062b7b0ae7488103caaa7b1b493/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/da10bef073d48b2d13e92fad38687c7bb6de76b6c2e39250e62828145fc5033b",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "f7a37a1e26ca4f4c9f5764714070b5186840341c394c48e90ed1902c889def94",
+        "evidenceSetDigest": "bfe25d24c2a13fe7b5c75bb159acfae190f62062b7b0ae7488103caaa7b1b493",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "da10bef073d48b2d13e92fad38687c7bb6de76b6c2e39250e62828145fc5033b",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "da10bef073d48b2d13e92fad38687c7bb6de76b6c2e39250e62828145fc5033b",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/CALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x26"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.neg.15"
+      ]
+    },
+    "87/STATICCALL/alternative/call": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "COMPARISON_RECORDED",
+          "scope": "87/STATICCALL/alternative/call/b660be4eca201e438817aca418e21587be5a22e90befb013dbede788620ae0c4/f1bea76c6b4e2bf05263872bd0de3c5c09a661e4a619ceec75b0272a0d6b3955/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/62aae149cdb20728414a8978643a374272403dc4995b2fc2226b0e126846b6f8",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "violation"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40128,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "b660be4eca201e438817aca418e21587be5a22e90befb013dbede788620ae0c4",
+        "evidenceSetDigest": "f1bea76c6b4e2bf05263872bd0de3c5c09a661e4a619ceec75b0272a0d6b3955",
+        "outcome": "REFUTED",
+        "reasonCode": "rvr.v0.digest_mismatch",
+        "resultDigest": "62aae149cdb20728414a8978643a374272403dc4995b2fc2226b0e126846b6f8",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "VIOLATED",
+      "replay": {
+        "canonicalResultDigest": "62aae149cdb20728414a8978643a374272403dc4995b2fc2226b0e126846b6f8",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.v0.digest_mismatch"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 27128,
+          "return_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+          "returndatasize": 32,
+          "slot": 0,
+          "success": 1
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x28"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.synthetic.zero"
+      ]
+    },
+    "87/STATICCALL/alternative/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "87/STATICCALL/alternative/decision/b24340c843dcffd5048dedcf2b4f9c660079017c0578231b7b2c0ed031f068d6/e365fe7d05c446b80739c0a6599d0c51faa7f852d28ba10aaa34db9d622dac9b/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/fe8ef0cb848366b0e4e2cba28ecf674573cbd1e114269e7899fb2db7d42a15ee",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "b24340c843dcffd5048dedcf2b4f9c660079017c0578231b7b2c0ed031f068d6",
+        "evidenceSetDigest": "e365fe7d05c446b80739c0a6599d0c51faa7f852d28ba10aaa34db9d622dac9b",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "fe8ef0cb848366b0e4e2cba28ecf674573cbd1e114269e7899fb2db7d42a15ee",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "fe8ef0cb848366b0e4e2cba28ecf674573cbd1e114269e7899fb2db7d42a15ee",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x28"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.synthetic.zero"
+      ]
+    },
+    "87/STATICCALL/identity/call": {
+      "bridge": {
+        "call": true,
+        "consensus": false,
+        "decision": false,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "CALL_OBSERVATIONS_EQUAL",
+          "scope": "87/STATICCALL/identity/call/b660be4eca201e438817aca418e21587be5a22e90befb013dbede788620ae0c4/ca862101fe3395b91ea6b7658d13aea2556cb4013d9351517ce59e6b9ab5c09b/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/8625b162de28039a01da03252d596b3a41222c330c5ec389aa49d07d353085ee",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40128,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "mode": "call",
+      "receipt": {
+        "claimDigest": "b660be4eca201e438817aca418e21587be5a22e90befb013dbede788620ae0c4",
+        "evidenceSetDigest": "ca862101fe3395b91ea6b7658d13aea2556cb4013d9351517ce59e6b9ab5c09b",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "8625b162de28039a01da03252d596b3a41222c330c5ec389aa49d07d353085ee",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "8625b162de28039a01da03252d596b3a41222c330c5ec389aa49d07d353085ee",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false,
+          "caller_gas_delta": 40128,
+          "return_hex": "",
+          "returndatasize": 0,
+          "slot": 42,
+          "success": 0
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x26"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.neg.15"
+      ]
+    },
+    "87/STATICCALL/identity/decision": {
+      "bridge": {
+        "call": false,
+        "consensus": false,
+        "decision": true,
+        "exact": true,
+        "later": false,
+        "manifest": true,
+        "offer": {
+          "authority_class": "INDEPENDENT_RECOMPUTATION",
+          "claim_type": "DECISION_EQUAL",
+          "scope": "87/STATICCALL/identity/decision/b24340c843dcffd5048dedcf2b4f9c660079017c0578231b7b2c0ed031f068d6/e365fe7d05c446b80739c0a6599d0c51faa7f852d28ba10aaa34db9d622dac9b/51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948/fe8ef0cb848366b0e4e2cba28ecf674573cbd1e114269e7899fb2db7d42a15ee",
+          "verification_time": "snapshot"
+        },
+        "other": false,
+        "tsei": "stable"
+      },
+      "left": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "mode": "decision",
+      "receipt": {
+        "claimDigest": "b24340c843dcffd5048dedcf2b4f9c660079017c0578231b7b2c0ed031f068d6",
+        "evidenceSetDigest": "e365fe7d05c446b80739c0a6599d0c51faa7f852d28ba10aaa34db9d622dac9b",
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "fe8ef0cb848366b0e4e2cba28ecf674573cbd1e114269e7899fb2db7d42a15ee",
+        "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+      },
+      "relation": "PRESERVED",
+      "replay": {
+        "canonicalResultDigest": "fe8ef0cb848366b0e4e2cba28ecf674573cbd1e114269e7899fb2db7d42a15ee",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "right": {
+        "authority": "NONE",
+        "label": "empty",
+        "scope": "87/STATICCALL/empty/40000",
+        "value": {
+          "accepted": false
+        }
+      },
+      "routes": [
+        "0x26",
+        "0x26"
+      ],
+      "source_ids": [
+        "87.neg.15",
+        "87.neg.15"
+      ]
+    }
+  },
+  "verification_profile": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+}

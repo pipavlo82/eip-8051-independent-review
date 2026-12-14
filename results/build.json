@@ -1,0 +1,14 @@
+{
+ "binary_sha256": "bd46f530aa62283c7d85322a288f4cdb8126e2db6af0bf33d199a4a68ea90247",
+ "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+ "lock_sha256": "a33fd898dbc876b8cd911eff5dfa300e3a91e59f721dceabc46e7e7770b42505",
+ "rustc": [
+  "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+  "binary: rustc",
+  "commit-hash: 8bab26f4f68e0e26f0bb7960be334d5b520ea452",
+  "commit-date: 2026-07-14",
+  "host: x86_64-pc-windows-msvc",
+  "release: 1.97.1",
+  "LLVM version: 22.1.6"
+ ]
+}

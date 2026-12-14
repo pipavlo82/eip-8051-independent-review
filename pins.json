@@ -1,0 +1,131 @@
+{
+ "65_paired_count_seed_pk_sk_msg_prefix": 100,
+ "87_paired_count_seed_pk_sk_msg_prefix": 100,
+ "api_head_associated_prs": [],
+ "archive": {
+  "blob": "48218656dd25f5fdae7ab6fb31516b26d6e877dc",
+  "bytes": 51427055,
+  "sha256": "5ec2749c13f612a39d541bf91fcf83b16ce4e7c68c4812e2ecbd20b5f14e13c6"
+ },
+ "archive_comment": "1e8acb5d38ba359f61a5bb3e3a7d56242ddf3b20",
+ "base": "b65a019600003b4dd7e8a4b39bc7961f7edecd95",
+ "base_meta": {
+  "api_tree_response_sha256": "0388afa3fd72922c7ebdf7c0fda4fb4444cb798fa839404e2efad21047507089",
+  "date": "2026-12-14T17:10:40Z",
+  "github_verification": "valid",
+  "leaves": 1495,
+  "message": "Update EIP-8483: add consolidation target and sweep threshold fields\n\nMerged by EIP-Bot.",
+  "parents": [
+   "43e55e93efa6f3be2a1bc7a95f35ecf3306c4391"
+  ],
+  "tree": "2ee118f4a18f9c0b8d20579ea9ace336c7f57f05",
+  "trees_rehashed": 162
+ },
+ "branch": "siriusthemaster/EIPs:test/eip-8051-negative-vectors",
+ "delta": {
+  "assets/eip-8051/README.md": [
+   [
+    "100644",
+    "46bf245026d14dde00c66760ba759f21341a9e00"
+   ],
+   [
+    "100644",
+    "f734616b20abd9d73dd8831edd9b85bf35aa9bf8"
+   ]
+  ],
+  "assets/eip-8051/mldsa65_32_invalid.rsp": [
+   null,
+   [
+    "100644",
+    "d8b0d91073ffd712c53e738fac1f1955a8ac1eb9"
+   ]
+  ],
+  "assets/eip-8051/mldsa87_32_invalid.rsp": [
+   null,
+   [
+    "100644",
+    "a1072c52ce034139e437894fc26ebd694481aeac"
+   ]
+  ]
+ },
+ "files": {
+  "EIPS/eip-7932.md": {
+   "blob": "73a5bdf497a2addc413c12dc1f382fdbb4623b4e",
+   "bytes": 9660,
+   "sha256": "c5266933ec2fc97d8b3aa76299fdf045829c7ec1be801ae164bdef54f70f2466"
+  },
+  "EIPS/eip-8051.md": {
+   "blob": "356efb5aa47a153440e4c3044ee3f0c4e53740ba",
+   "bytes": 21787,
+   "sha256": "bdbcc650fdab04345e42602c8199040d22cb5652559e9df74f8cc8e39fe444b2"
+  },
+  "EIPS/eip-8355.md": {
+   "blob": "2db59ad3f975b7146ded39543d64e7c22bbca648",
+   "bytes": 21148,
+   "sha256": "01207bab5558e0692ba295b81a64e1d349f634a3b6dc127433fc3f4d31aed714"
+  },
+  "LICENSE.md": {
+   "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+   "bytes": 7048,
+   "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  "assets/eip-8051/README.md": {
+   "blob": "f734616b20abd9d73dd8831edd9b85bf35aa9bf8",
+   "bytes": 4193,
+   "sha256": "871e0e21577756d69b6034a05031df2ed44087fc949620c43e0228a4db6003f2"
+  },
+  "assets/eip-8051/mldsa65_32.rsp": {
+   "blob": "5bf9dd4ca73890d53c35f5d795713917f8e6bb76",
+   "bytes": 1887804,
+   "sha256": "f99d55c97ae2bfcbc069f8b16ab8ae16fe69dd16295f0ddf71b7e518b5506194"
+  },
+  "assets/eip-8051/mldsa65_32_invalid.rsp": {
+   "blob": "d8b0d91073ffd712c53e738fac1f1955a8ac1eb9",
+   "bytes": 388409,
+   "sha256": "9c9789a17f7a5a5e093ed0e9acdc1818ac7255f8375d7f94f557bcfdfef7ec91"
+  },
+  "assets/eip-8051/mldsa65_nist.rsp": {
+   "blob": "d67df9ecd1daf5ca42e54528715dd87f458c1679",
+   "bytes": 2541771,
+   "sha256": "3c9427c9939788031cbaf2cdfa3e49c1e69ead5584516ad513567a4880fa64b6"
+  },
+  "assets/eip-8051/mldsa87_32.rsp": {
+   "blob": "5df95721771baebc36fd7910260ec3acd5766f6b",
+   "bytes": 2452204,
+   "sha256": "b8d4db274e91015b6c398cf2cb258c39be46e25c4f2aee3b5ebebd2a93b73594"
+  },
+  "assets/eip-8051/mldsa87_32_invalid.rsp": {
+   "blob": "a1072c52ce034139e437894fc26ebd694481aeac",
+   "bytes": 520273,
+   "sha256": "f4dc7b1aa53f9cf787ae401a35d98e1805e189f18962e74bae50c02679993d6b"
+  },
+  "assets/eip-8051/mldsa87_nist.rsp": {
+   "blob": "ad9a3bfcea5670d7399d81854370039e7e9492f1",
+   "bytes": 3106171,
+   "sha256": "8f35a98d3672e89fe8b4d461ff62a145edfe972e515a9bccec248b7899b718ec"
+  }
+ },
+ "fips204": {
+  "blob": "33368b886ea21b1192c2f3d80ed1a1aeaae42e78",
+  "bytes": 3291746,
+  "sha256": "57239b9f84c03227eda3ca0991204dc7764c79af9ce2e6824eda774918d46b6b"
+ },
+ "head": "1e8acb5d38ba359f61a5bb3e3a7d56242ddf3b20",
+ "head_meta": {
+  "api_tree_response_sha256": "146faa39bdd7db19d2b8bab5d315995e8a5775d51c2a61be574d635573093564",
+  "date": "2026-12-14T18:53:48Z",
+  "github_verification": "unsigned",
+  "leaves": 1497,
+  "message": "Update EIP-8051: add negative KAT vectors (hint encoding, z norm bound, lengths, context)",
+  "parents": [
+   "b65a019600003b4dd7e8a4b39bc7961f7edecd95"
+  ],
+  "tree": "2b65201e1c9a7c255a313e14892f3104a97ab1a5",
+  "trees_rehashed": 162
+ },
+ "patch": {
+  "blob": "9d137e6698780de46e6f5413073b71047d8a9122",
+  "bytes": 913431,
+  "sha256": "0780f76045b89ff6b8da5430799bd6b8fcf4694e8cce4bcc2a5f6c3a91905779"
+ }
+}

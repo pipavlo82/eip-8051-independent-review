@@ -1,0 +1,338 @@
+{
+ "65.all_ff": {
+  "accepted": false,
+  "bound": 524092,
+  "ct": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "equal": null,
+  "first": -524287,
+  "hint_counts": [
+   255,
+   255,
+   255,
+   255,
+   255,
+   255
+  ],
+  "hint_errors": [
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity"
+  ],
+  "hint_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "last": -524287,
+  "maximum": -524287,
+  "minimum": -524287,
+  "norm": 524287,
+  "norm_ok": false,
+  "offset": null,
+  "sha256": "295c87603610d1f11e1746b38b67454518be8efbb93d98dda5c3be27aadfd5b7",
+  "violation_count": 1280,
+  "violations": [
+   [
+    0,
+    0,
+    -524287
+   ],
+   [
+    0,
+    1,
+    -524287
+   ],
+   [
+    0,
+    2,
+    -524287
+   ],
+   [
+    0,
+    3,
+    -524287
+   ],
+   [
+    0,
+    4,
+    -524287
+   ],
+   [
+    0,
+    5,
+    -524287
+   ],
+   [
+    0,
+    6,
+    -524287
+   ],
+   [
+    0,
+    7,
+    -524287
+   ],
+   [
+    0,
+    8,
+    -524287
+   ],
+   [
+    0,
+    9,
+    -524287
+   ]
+  ]
+ },
+ "65.compound": {
+  "a_permutations": 150,
+  "a_rejects": 7,
+  "accepted": false,
+  "ball_bytes": 63,
+  "bound": 524092,
+  "ct": "1ea814081fbf1d3938317518e58a937edba5f3d9b3e2eb84ce5466654a22a055755374af432bb99c9fa7329cc312c662",
+  "ctx61": false,
+  "equal": false,
+  "first": -468854,
+  "hint_counts": [
+   4,
+   8,
+   15,
+   21,
+   26,
+   33
+  ],
+  "hint_errors": [
+   "padding"
+  ],
+  "hint_hex": "58a3d6dc181dbfc302127296a6a9d725636a8082a01a3549e6ee103c51b1bfd6db0000000000000000000000000000000000000000010004080f151a21",
+  "last": 315301,
+  "max_poly_rejects": 2,
+  "maximum": 524005,
+  "minimum": -521171,
+  "mu": "87d8f1328505fa3e9d12ba0ab75080ca9abf05fcc975d2fa7aa0b6067632dcb4b6710f36684445e86e6cdc2a998411df03864120836bf9582b6e9a93cdb6235b",
+  "no_prefix": false,
+  "norm": 524005,
+  "norm_ok": true,
+  "offset": 3333,
+  "other_permutations": 24,
+  "projection": true,
+  "recomputed": "a4cc161e393b0d13b9582e199cfcb4ebbbb167d7c9afd6c9d7a7434d08532b3326e5098501c75b67e3f089204deca2bb",
+  "sha256": "316495aadac501b55f79fcd9b4af4236bcd93d6a16e9965d9ccab14e646a4091",
+  "tr": "04d45a155fbd534ec09bee119b6f14baf84bcc4d3a03fc0db2b61b55156f138ae606cc03ff4d6090a4dc8630d3ed13dd6a524931ae7376367e4cc95baffd8d97",
+  "violation_count": 0,
+  "violations": [],
+  "w1_sha256": "01b37e9994750c781ef6ffaabdceecb7abcd796a2049c21545acd7bf1ed3ff5b"
+ },
+ "65.pad_mid": {
+  "a_permutations": 150,
+  "a_rejects": 7,
+  "accepted": false,
+  "ball_bytes": 63,
+  "bound": 524092,
+  "ct": "1ea814081fbf1d3938317518e58a937edba5f3d9b3e2eb84ce5466654a22a055755374af432bb99c9fa7329cc312c662",
+  "ctx61": false,
+  "equal": true,
+  "first": -468854,
+  "hint_counts": [
+   4,
+   8,
+   15,
+   21,
+   26,
+   33
+  ],
+  "hint_errors": [
+   "padding"
+  ],
+  "hint_hex": "58a3d6dc181dbfc302127296a6a9d725636a8082a01a3549e6ee103c51b1bfd6db0000000000000000000000000000000000000000010004080f151a21",
+  "last": 315301,
+  "max_poly_rejects": 2,
+  "maximum": 524005,
+  "minimum": -521171,
+  "mu": "8a533be960d2138b7d18b15adb36d68095bd9621f0f90a2187987cdf46301fa4c4a34fd7912a31131b76a3a06c479a0c7e21cfc020e23da1b700bdd7b7eb3d41",
+  "no_prefix": false,
+  "norm": 524005,
+  "norm_ok": true,
+  "offset": 3333,
+  "other_permutations": 24,
+  "projection": true,
+  "recomputed": "1ea814081fbf1d3938317518e58a937edba5f3d9b3e2eb84ce5466654a22a055755374af432bb99c9fa7329cc312c662",
+  "sha256": "591fcde11fd5a9830dc5e030f808d4f5bec9f7b24f57f7de4843231b87945143",
+  "tr": "04d45a155fbd534ec09bee119b6f14baf84bcc4d3a03fc0db2b61b55156f138ae606cc03ff4d6090a4dc8630d3ed13dd6a524931ae7376367e4cc95baffd8d97",
+  "violation_count": 0,
+  "violations": [],
+  "w1_sha256": "01b37e9994750c781ef6ffaabdceecb7abcd796a2049c21545acd7bf1ed3ff5b"
+ },
+ "87.all_ff": {
+  "accepted": false,
+  "bound": 524168,
+  "ct": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "equal": null,
+  "first": -524287,
+  "hint_counts": [
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255,
+   255
+  ],
+  "hint_errors": [
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity",
+   "capacity"
+  ],
+  "hint_hex": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "last": -524287,
+  "maximum": -524287,
+  "minimum": -524287,
+  "norm": 524287,
+  "norm_ok": false,
+  "offset": null,
+  "sha256": "1590af4a3012ec2be18a8edb0678651dafe0fe23e15600e5fde6496221225019",
+  "violation_count": 1792,
+  "violations": [
+   [
+    0,
+    0,
+    -524287
+   ],
+   [
+    0,
+    1,
+    -524287
+   ],
+   [
+    0,
+    2,
+    -524287
+   ],
+   [
+    0,
+    3,
+    -524287
+   ],
+   [
+    0,
+    4,
+    -524287
+   ],
+   [
+    0,
+    5,
+    -524287
+   ],
+   [
+    0,
+    6,
+    -524287
+   ],
+   [
+    0,
+    7,
+    -524287
+   ],
+   [
+    0,
+    8,
+    -524287
+   ],
+   [
+    0,
+    9,
+    -524287
+   ]
+  ]
+ },
+ "87.compound": {
+  "a_permutations": 280,
+  "a_rejects": 19,
+  "accepted": false,
+  "ball_bytes": 77,
+  "bound": 524168,
+  "ct": "51df487090d9adec83e3b88dfead7ca1c6c06c32454b36c2544741c46d080d617e287be2be55f3531ef7b6261c65060452d218cafd987334c98487b690406489",
+  "ctx61": false,
+  "equal": false,
+  "first": 59863,
+  "hint_counts": [
+   6,
+   12,
+   20,
+   28,
+   37,
+   41,
+   49,
+   53
+  ],
+  "hint_errors": [
+   "padding"
+  ],
+  "hint_hex": "0f18357a7ff11341595b87b907455d7394b7baf10d454d7183889adf1c212735739aadbade00153ef70a324a508d93c7cb06484ca300000000000000000000000000000000000000000100060c141c25293135",
+  "last": 196626,
+  "max_poly_rejects": 2,
+  "maximum": 524102,
+  "minimum": -523981,
+  "mu": "dde67e3db4d1ab17a858e4b26f37ab065b36cb5c826c17d0d4be86dfde56883b975736e44defe3bd01975054cebf7a5611f72bd3683ea0032c040e3412db51c5",
+  "no_prefix": false,
+  "norm": 524102,
+  "norm_ok": true,
+  "offset": 4649,
+  "other_permutations": 31,
+  "projection": true,
+  "recomputed": "fc09ad1a7fa3d6373f84f3e68921881fba0cf3d011be796b31f52344f4dce1a5f5601ab5135863bb785049bec142b16c2470d6be13d04c9f02921139820bebbf",
+  "sha256": "01493fce63be8cf8470134023a604d49d8f748634f3ff578b1204f1be2c544bd",
+  "tr": "9c666136197385c1e3eea6f5e484503f1c33d7abee2ac45073b0d8b51c649a1d23adb8b6266100c33bee32d25c4663e8b7f6df9647894dc146fabe7ac5b5fd5f",
+  "violation_count": 0,
+  "violations": [],
+  "w1_sha256": "a46c5d0512d34cb961fc7b31f4f855374c317e6a321e5c021e86b9e3af4a2c71"
+ },
+ "87.pad_mid": {
+  "a_permutations": 280,
+  "a_rejects": 19,
+  "accepted": false,
+  "ball_bytes": 77,
+  "bound": 524168,
+  "ct": "51df487090d9adec83e3b88dfead7ca1c6c06c32454b36c2544741c46d080d617e287be2be55f3531ef7b6261c65060452d218cafd987334c98487b690406489",
+  "ctx61": false,
+  "equal": true,
+  "first": 59863,
+  "hint_counts": [
+   6,
+   12,
+   20,
+   28,
+   37,
+   41,
+   49,
+   53
+  ],
+  "hint_errors": [
+   "padding"
+  ],
+  "hint_hex": "0f18357a7ff11341595b87b907455d7394b7baf10d454d7183889adf1c212735739aadbade00153ef70a324a508d93c7cb06484ca300000000000000000000000000000000000000000100060c141c25293135",
+  "last": 196626,
+  "max_poly_rejects": 2,
+  "maximum": 524102,
+  "minimum": -523981,
+  "mu": "e39dfebd046a18a0d78c7124f4afe4848a60b3621d7689bd4526818b28a2eead4f15b28273e9210452d9b3ef6ad1b89dab5a80c5096815e567404b3c47a2c4a2",
+  "no_prefix": false,
+  "norm": 524102,
+  "norm_ok": true,
+  "offset": 4649,
+  "other_permutations": 31,
+  "projection": true,
+  "recomputed": "51df487090d9adec83e3b88dfead7ca1c6c06c32454b36c2544741c46d080d617e287be2be55f3531ef7b6261c65060452d218cafd987334c98487b690406489",
+  "sha256": "c136ec5063af6a58ad5a9323c70678bea8c67479a5f1f21b4c94ae082082071b",
+  "tr": "9c666136197385c1e3eea6f5e484503f1c33d7abee2ac45073b0d8b51c649a1d23adb8b6266100c33bee32d25c4663e8b7f6df9647894dc146fabe7ac5b5fd5f",
+  "violation_count": 0,
+  "violations": [],
+  "w1_sha256": "a46c5d0512d34cb961fc7b31f4f855374c317e6a321e5c021e86b9e3af4a2c71"
+ }
+}
